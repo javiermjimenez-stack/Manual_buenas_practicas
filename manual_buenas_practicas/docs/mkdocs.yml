@@ -1,0 +1,53 @@
+site_name: Manual de Buenas Prácticas de Ciberseguridad
+site_author: Enrique Tejero Lara y Francisco Javier Moreno Barroso
+site_description: Guía técnica para la protección de sistemas de información y activos empresariales
+
+theme:
+  name: material
+  language: es
+  icon:
+    logo: material/shield-lock
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: blue grey
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Inicio: index.md
+  - Clasificación de Amenazas: amenazas.md
+  - Gestión de Activos: gestion_activos.md
+  - Operaciones y Accesos: seguridad_operaciones.md
+  - Copias de Seguridad: backups.md
+  - Conclusiones y Referencias: conclusiones.md

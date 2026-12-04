@@ -1,17 +1,21 @@
 # Manual de Buenas Prácticas de Ciberseguridad
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Los avances tecnológicos en Internet, las redes, los dispositivos y la computación en la nube —junto al comercio electrónico, las redes sociales y las herramientas de colaboración— han transformado la forma de hacer negocios. Actualmente, las empresas basan su actividad en los sistemas de información, lo que las convierte en el objetivo principal de los ciberdelincuentes.
 
-## Commands
+![Infraestructura y Ciberseguridad](img/seguridad.jpg)
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Importancia de la infraestructura tecnológica
+Es fundamental gestionar adecuadamente la infraestructura sobre la cual se sostiene la información de una organización:
 
-## Project layout
+* Servidores y dispositivos de red.
+* Repositorios documentales.
+* Aplicaciones y sistemas de gestión empresarial.
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+## Estructura de este manual
+* [Clasificación de las amenazas](amenazas.md): Riesgos externos e internos, tanto intencionados como accidentales.
+* [Gestión de activos](gestion_activos.md): Inventario, clasificación de la información y base de datos CMDB.
+* [Seguridad en operaciones y accesos](seguridad_operaciones.md): Parches, antivirus, copias de seguridad y política de contraseñas.
+* [Conclusiones y referencias](conclusiones.md): Valoración final y bibliografía utilizada.
+
+!!! info "Objetivo del documento"
+    Establecer un marco técnico de referencia para reducir la exposición al riesgo y garantizar la continuidad del negocio ante incidentes de seguridad.
