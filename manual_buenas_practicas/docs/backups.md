@@ -19,10 +19,10 @@ Al almacenar las copias en medios físicos (cintas magnéticas, discos duros ext
 
 ## Medidas de seguridad física y lógica
 
-!!! warning "Protección frente a desastres y accesos no autorizados"
+!!! info "Protección frente a desastres y accesos no autorizados"
     * **Ubicación externa:** Almacenar las copias en sitios cerrados seguros y en una **ubicación física distinta** a la de los datos originales (regla 3-2-1).
     * **Control de acceso:** Restringir el acceso físico y lógico a las ubicaciones de respaldo exclusivamente al personal técnico autorizado.
     * **Cifrado:** Cifrar las copias de seguridad antes de trasladarlas o subirlas a almacenamiento externo.
 
-??? question "¿Qué es la regla 3-2-1 en copias de seguridad?"
+??? info "¿Qué es la regla 3-2-1 en copias de seguridad?"
     Consiste en mantener **3 copias** de tus datos importantes, almacenadas en **2 soportes distintos** (por ejemplo, servidor local y disco externo/NAS), con al menos **1 copia fuera de la oficina** o en una ubicación aislada.
