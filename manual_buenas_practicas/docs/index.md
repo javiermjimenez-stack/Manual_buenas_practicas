@@ -14,6 +14,6 @@ Es fundamental gestionar adecuadamente la infraestructura sobre la cual se sosti
 ## Estructura de este manual
 * [Clasificación de las amenazas](amenazas.md): Riesgos externos e internos, tanto intencionados como accidentales.
 * [Gestión de activos](gestion_activos.md): Inventario, clasificación de la información y base de datos CMDB.
-* [Seguridad en operaciones y accesos](seguridad_operaciones.md): Parches, antivirus, copias de seguridad y política de contraseñas.
+* [Seguridad en operaciones y accesos](seguridad_operaciones.md): Parches, antivirus y política de contraseñas.
+* [Copias de seguridad (Backups)](backups.md): Planificación, selección de soportes, regla 3-2-1 y pruebas de restauración.
 * [Conclusiones y referencias](conclusiones.md): Valoración final y bibliografía utilizada.
-
