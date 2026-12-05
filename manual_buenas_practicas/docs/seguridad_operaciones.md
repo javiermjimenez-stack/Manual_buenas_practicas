@@ -1,5 +1,3 @@
-#### Página 4: `docs/seguridad_operaciones.md` (Operaciones, copias y contraseñas)
-```markdown
 # Seguridad de las Operaciones y Control de Accesos
 
 La seguridad operacional garantiza el correcto funcionamiento del equipamiento desde su puesta en marcha hasta su mantenimiento diario, actualización y monitorización.
@@ -10,6 +8,6 @@ La seguridad operacional garantiza el correcto funcionamiento del equipamiento d
 * **Control antivirus:** Todos los equipos deben estar integrados en la consola centralizada del antivirus corporativo con análisis periódicos programados.
 
 ### Ejemplo de actualización preventiva en servidores Linux
-```bash
+
 # Actualizar lista de paquetes y aplicar parches de seguridad
 sudo apt update && sudo apt upgrade -y

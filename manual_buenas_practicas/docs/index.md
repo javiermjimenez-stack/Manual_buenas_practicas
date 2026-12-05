@@ -17,5 +17,3 @@ Es fundamental gestionar adecuadamente la infraestructura sobre la cual se sosti
 * [Seguridad en operaciones y accesos](seguridad_operaciones.md): Parches, antivirus, copias de seguridad y política de contraseñas.
 * [Conclusiones y referencias](conclusiones.md): Valoración final y bibliografía utilizada.
 
-!!! info "Objetivo del documento"
-    Establecer un marco técnico de referencia para reducir la exposición al riesgo y garantizar la continuidad del negocio ante incidentes de seguridad.

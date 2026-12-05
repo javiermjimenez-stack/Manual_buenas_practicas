@@ -1,5 +1,3 @@
-#### Página 5: `docs/conclusiones.md` (Conclusiones y Referencias)
-```markdown
 # Conclusiones y Referencias
 
 ## Conclusiones y mejoras futuras
